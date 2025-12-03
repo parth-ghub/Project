@@ -1,0 +1,15 @@
+The quick brown fox jumps over the lazy dog
+Programming in C is fun and challenging
+Practice makes perfect in typing
+Arrays store multiple values of the same type
+Functions help organize code better
+Loops make repetitive tasks easier
+Structures group related data together
+Pointers provide direct memory access
+File handling enables persistent data storage
+Memory management is crucial in C programming
+Data structures are fundamental to computer science
+Algorithms solve computational problems efficiently
+Variables store data during program execution
+Conditional statements control program flow
+Recursion is a powerful programming technique
